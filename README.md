@@ -1,7 +1,7 @@
 # wrangler
 
 ## Overview
-Short description of what this tool or system does.
+Network Automation tool to collect network device information
 
 ## Motivation
 Why this project exists and what problem it solves.
